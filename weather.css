@@ -1,0 +1,65 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f6d365, #fda085); /* yellow-orange gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container box */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    width: 320px;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50; /* dark blue */
+}
+
+/* Input box */
+#city {
+    padding: 10px;
+    width: 80%;
+    border: 2px solid #27ae60; /* green border */
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#city:focus {
+    border-color: #f39c12; /* orange focus */
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background: #27ae60; /* green */
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2ecc71; /* lighter green */
+}
+
+/* Result box */
+.result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
